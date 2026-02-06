@@ -161,13 +161,11 @@ async def seed_database():
         "signatories": [
             {
                 "name": "Oziegbe Akhenisi",
-                "role": "Signatory A",
-                "avatar": "https://images.unsplash.com/photo-1769636929261-e913ed023c83?crop=entropy&cs=srgb&fm=jpg&q=85"
+                "role": "Signatory A"
             },
             {
                 "name": "Oseagwina Akhenisi",
-                "role": "Signatory B",
-                "avatar": "https://images.unsplash.com/photo-1762522927402-f390672558d8?crop=entropy&cs=srgb&fm=jpg&q=85"
+                "role": "Signatory B"
             }
         ]
     }
