@@ -37,7 +37,6 @@ class Signatory(BaseModel):
     model_config = ConfigDict(extra="ignore")
     name: str
     role: str
-    avatar: str
 
 class Account(BaseModel):
     model_config = ConfigDict(extra="ignore")
