@@ -99,10 +99,9 @@ export default function Dashboard({ user, onLogout }) {
                 <div className="space-y-4">
                   {account?.signatories.map((signatory, index) => (
                     <div key={index} className="flex items-center gap-3 p-3 rounded-lg hover:bg-gray-50 transition-colors" data-testid={`signatory-${index}`}>
-                      <Avatar className="h-12 w-12 border-2 border-gray-100">
-                        <AvatarImage src={signatory.avatar} alt={signatory.name} />
-                        <AvatarFallback>{signatory.name.split(' ').map(n => n[0]).join('')}</AvatarFallback>
-                      </Avatar>
+                      <div className="h-12 w-12 rounded-full bg-[#E3000F] flex items-center justify-center text-white font-bold border-2 border-gray-100">
+                        {signatory.name.split(' ').map(n => n[0]).join('')}
+                      </div>
                       <div>
                         <p className="font-semibold text-sm">{signatory.name}</p>
                         <p className="text-xs text-gray-500">{signatory.role}</p>
